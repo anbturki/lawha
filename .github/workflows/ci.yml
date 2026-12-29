@@ -47,3 +47,8 @@ jobs:
         working-directory: site
       - run: bun run build
         working-directory: site
+      # Chrome is on the runner. The two other browsers are run by hand before a release.
+      - run: bun run test:browser
+        working-directory: site
+        env:
+          TEST_BROWSERS: chromium

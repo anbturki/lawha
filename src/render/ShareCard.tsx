@@ -7,6 +7,7 @@ import { groupMarksWithWords } from "@/domain/mark-groups";
 import { SURAH_TITLE_FONT, surahTitle } from "@/domain/surah-title";
 import { LINE_FADE_MS } from "@/domain/video-timeline";
 import type { Ayah } from "@/quran/store";
+import { subtitleFor } from "./card-text";
 import { creditLines } from "./credit";
 
 export type LineReveal = { lines: string[]; visible: number };
@@ -37,15 +38,6 @@ const SOFT = 0.78;
 /** Three digits need smaller figures to stay inside the ring. */
 const SEAL_FONT_SIZES = [0.56, 0.5, 0.42] as const;
 const SEAL_SIZE = 0.98;
-
-function subtitleFor(ayahs: Ayah[]): string {
-  const first = ayahs[0];
-  const last = ayahs[ayahs.length - 1];
-  if (first === undefined || last === undefined) return "";
-  const from = toArabicDigits(first.number);
-  const ayahPart = ayahs.length === 1 ? `الآية ${from}` : `الآيات ${from} - ${toArabicDigits(last.number)}`;
-  return `${ayahPart} · الجزء ${toArabicDigits(first.juz)} · الصفحة ${toArabicDigits(first.page)}`;
-}
 
 function AyahSeal({ number }: { number: number }) {
   const digits = toArabicDigits(number);

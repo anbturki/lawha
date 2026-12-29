@@ -11,7 +11,11 @@ if (location.hostname === "lawha.aliturki.com") {
       ui_host: "https://us.posthog.com",
       defaults: "2026-08-30",
       cross_subdomain_cookie: false,
-      session_recording: { maskAllInputs: true },
+      session_recording: {
+        maskAllInputs: true,
+        // The browser lists a person's own photo among the page's downloads, by an address that only works in that tab.
+        maskCapturedNetworkRequestFn: (request) => (request.name.startsWith("blob:") ? null : request),
+      },
       disable_surveys: true,
       capture_performance: { web_vitals: true },
       capture_exceptions: true,

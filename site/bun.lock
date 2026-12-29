@@ -6,9 +6,12 @@
       "name": "@lawha/site",
       "dependencies": {
         "@fontsource-variable/geist": "^6.0.1",
+        "@fontsource/amiri": "^6.0.0",
         "@fontsource/amiri-quran": "^6.0.0",
         "@fontsource/aref-ruqaa": "^6.0.0",
+        "@fontsource/noto-naskh-arabic": "^6.0.0",
         "@fontsource/noto-sans-arabic": "^6.0.0",
+        "@fontsource/scheherazade-new": "^6.0.0",
         "fumadocs-core": "17.0.4",
         "fumadocs-mdx": "16.1.6",
         "fumadocs-ui": "17.0.4",
@@ -18,6 +21,7 @@
       },
       "devDependencies": {
         "@tailwindcss/postcss": "^4.3.5",
+        "@types/bun": "^1.5.0",
         "@types/mdx": "^2.0.14",
         "@types/node": "^26.6.11",
         "@types/react": "^19.3.3",
@@ -49,11 +53,17 @@
 
     "@fontsource-variable/geist": ["@fontsource-variable/geist@6.0.1", "", {}, "sha512-4/ativG71vj54y7bqfHT6PvSzTmKAIQSg8h9ESi0PeSIdCzwrlrcGW/H9P3yE9UkJ3V1ef6U5XSqrZyKzYzgYw=="],
 
+    "@fontsource/amiri": ["@fontsource/amiri@6.0.0", "", {}, "sha512-LY447gskiKr+aOMyewjcTxNZ+5/7O89lCmjr3cCs5+3sa7QRre8nhumtCdziHVlZwdqGWR/1gqedd2eiIe3XWw=="],
+
     "@fontsource/amiri-quran": ["@fontsource/amiri-quran@6.0.0", "", {}, "sha512-jl4V7+Li14qjMR93jhYo2q1o1t+S9T7ywW/7Fs5CxWhZRAOJhdUvbFRhnICtlxk8SmZlnm6trXbXOE1hbe2/RA=="],
 
     "@fontsource/aref-ruqaa": ["@fontsource/aref-ruqaa@6.0.0", "", {}, "sha512-hqxjWeAgftfVpJVLhu4aKYc7H3ipJ/dJV2BLqgXzHyF8pJ8pDfuyq1TTqdQgsWPihpHGGqwoSF0M8qY6M9cxQg=="],
 
+    "@fontsource/noto-naskh-arabic": ["@fontsource/noto-naskh-arabic@6.0.0", "", {}, "sha512-2KMf6qgleNLbdwV29Q40fe5X1kT3aSgQHoHfdYgwZ+ET5BSCVXQa7AhUvavterOETX22twZ/sOYYASC4GBrmKw=="],
+
     "@fontsource/noto-sans-arabic": ["@fontsource/noto-sans-arabic@6.0.0", "", {}, "sha512-1o+7NXKsptntoqyLh6PJMirHBP34XoANYh5jA+kQyCRcX6BWHymXDnethsLy9NpE1maVvp9kPN7cjZHqGuYoKw=="],
+
+    "@fontsource/scheherazade-new": ["@fontsource/scheherazade-new@6.0.0", "", {}, "sha512-NLYemneFyw8U3ieAst9JcO3zBJfFzX/Q5Mv9bYxFcNh1vFrSDfHGi4H2CODTCKS9uD8AWsom6sSP7jGG4ntPXg=="],
 
     "@fuma-translate/react": ["@fuma-translate/react@1.0.2", "", { "peerDependencies": { "@types/react": "*", "react": "^19.2.0", "react-dom": "^19.2.0" }, "optionalPeers": ["@types/react"] }, "sha512-uOiOtBx3nRXR8Nu1GzBf1tApgF1FErDBTHxRIAQeyQdyOoZbrNRN6H4kDCWObY4qyGeGbHydG0DHzgeUgFDMIw=="],
 
@@ -211,6 +221,8 @@
 
     "@tailwindcss/postcss": ["@tailwindcss/postcss@4.3.5", "", { "dependencies": { "@alloc/quick-lru": "^5.2.0", "@tailwindcss/node": "4.3.5", "@tailwindcss/oxide": "4.3.5", "postcss": "^8.5.25", "tailwindcss": "4.3.5" } }, "sha512-FAV37Tlx9wBiT/hkfgVD0Q6CWsP2oUX3lf28nrfjW8+ksILjnpuFulUqWDfNR4/ZiEHHDRBX8DUTzD1Rys687A=="],
 
+    "@types/bun": ["@types/bun@1.5.0", "", { "dependencies": { "bun-types": "1.5.0" } }, "sha512-0M9ZFP/obsQnRCvch2JAtu4i4NOCs3Joij6C/vIeAnAql2Af90NZbgrFIOY/5KCZPQ0ModYyEfF6iCD95zsawQ=="],
+
     "@types/debug": ["@types/debug@4.1.13", "", { "dependencies": { "@types/ms": "*" } }, "sha512-KSVgmQmzMwPlmtljOomayoR89W4FynCAi3E8PPs7vmDVPe84hT+vGPKkJfThkmXs0x0jAaa9U8uW8bbfyS2fWw=="],
 
     "@types/estree": ["@types/estree@1.0.11", "", {}, "sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg=="],
@@ -286,6 +298,8 @@
     "bail": ["bail@2.0.2", "", {}, "sha512-0xO6mYd7JB2YesxDKplafRpsiOzPt9V02ddPCLbY1xYGPOX24NTyN50qnUxgCPcSoYMhKpAuBTjQoRZCAkUDRw=="],
 
     "baseline-browser-mapping": ["baseline-browser-mapping@2.11.46", "", { "bin": { "baseline-browser-mapping": "dist/cli.cjs" } }, "sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ=="],
+
+    "bun-types": ["bun-types@1.5.0", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-HRxf3tNMrtEtkN0nxmBQYyMGxXufB67mFDxuDqxjvBsPsl7w1sdegPZbB7m8I57YhK+wMCNQt3yaKI4NFATr6w=="],
 
     "caniuse-lite": ["caniuse-lite@1.0.30001835", "", {}, "sha512-IG9v1v4TDMba/t3JZ1D1z1N+t2WIkFg3OnHbYwKR0tgbFbDK86BjYKUF1tPV4AzSESzvrSEDCPHvNs6oL5oyww=="],
 

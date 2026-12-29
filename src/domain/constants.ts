@@ -1,11 +1,14 @@
 export const RATIOS = ["9:16", "4:5", "1:1"] as const;
 export type Ratio = (typeof RATIOS)[number];
 
+export const DEFAULT_MAX_VERSES = 20;
+
 export const EXPORT_KIND = { video: "video", photo: "photo", text: "text" } as const;
 export type ExportKind = (typeof EXPORT_KIND)[keyof typeof EXPORT_KIND];
 
 export const DIM_LEVEL_NAMES = ["None", "Light", "Medium", "Strong"] as const;
 export type DimLevelName = (typeof DIM_LEVEL_NAMES)[number];
+export const [NO_DIM, , PHOTO_DIM] = DIM_LEVEL_NAMES;
 
 export const DIM_ALPHAS: Record<DimLevelName, number> = {
   None: 0,

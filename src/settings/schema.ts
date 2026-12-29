@@ -1,6 +1,6 @@
 import { isAbsolute } from "node:path";
 import { z } from "zod";
-import { RATIOS } from "../domain/constants";
+import { DEFAULT_MAX_VERSES, RATIOS } from "../domain/constants";
 import { DEFAULT_QURAN_FONT, QURAN_FONTS } from "../domain/fonts";
 import { PAGE_COUNT } from "../quran/tanzil";
 import { DEFAULT_RECITER_ID, RECITER_IDS } from "../reciters/constants";
@@ -33,7 +33,7 @@ export const settingsSchema = z.strictObject({
   brandName: line(BRAND_NAME_MAX).default(""),
   brandLogo: folder.default(""),
   backgroundsFolder: folder.default(""),
-  maxVerses: wholeNumber(1, 50).default(20),
+  maxVerses: wholeNumber(1, 50).default(DEFAULT_MAX_VERSES),
   maxVideoSeconds: wholeNumber(10, 600).default(180),
   maxUploadMb: wholeNumber(1, 50).default(15),
   browser: z.enum(BROWSERS).default("auto"),

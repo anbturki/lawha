@@ -1,5 +1,5 @@
 import { DEFAULT_BACKGROUND_ID, isBuiltInBackground } from "@/backgrounds/built-in";
-import { DIM_LEVEL_NAMES, EXPORT_KIND, type DimLevelName, type ExportKind, type Ratio } from "@/domain/constants";
+import { EXPORT_KIND, NO_DIM, PHOTO_DIM, type DimLevelName, type ExportKind, type Ratio } from "@/domain/constants";
 import { ONE_AT_A_TIME, type DisplayMode } from "@/domain/display-mode";
 import type { QuranFontId } from "@/domain/fonts";
 import type { ReciterId } from "@/reciters/constants";
@@ -30,7 +30,6 @@ type EditorInit = {
 };
 
 const FIRST_AYAH = 1;
-const [NO_DIM, , PHOTO_DIM] = DIM_LEVEL_NAMES;
 
 export function createEditorState(init: EditorInit): EditorState {
   return {

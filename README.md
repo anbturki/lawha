@@ -2,6 +2,8 @@
 
 Make Quran shorts on your own computer. Pick the verses, a reciter and a background, and save a video, a photo or plain text.
 
+Only need a photo or text? [Open Lawha in your browser](https://lawha.aliturki.com/app), with nothing to install.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anbturki/lawha/main/docs/screenshots/editor-dark.webp">
   <img alt="The Lawha editor: verses, reciter, font, shape and background on the left, and a finished panel with a verse of Ash-Sharh on the right" src="https://raw.githubusercontent.com/anbturki/lawha/main/docs/screenshots/editor-light.webp">

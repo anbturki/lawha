@@ -11,7 +11,8 @@
     "check": "bun run typecheck && bun run lint && bun run test && bun run check:architecture",
     "prepack": "bun run build",
     "version:bump": "npm version --no-git-tag-version --preid alpha",
-    "test:e2e": "bun test e2e"
+    "test:e2e": "bun test e2e",
+    "measure:shaping": "bun scripts/measure-shaping.ts"
   },
   "dependencies": {
     "@clack/prompts": "^1.9.1",

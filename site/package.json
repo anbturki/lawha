@@ -5,13 +5,17 @@
   "scripts": {
     "dev": "next dev -p 3585 -H 127.0.0.1",
     "build": "next build",
-    "typecheck": "next typegen && tsc --noEmit"
+    "typecheck": "next typegen && tsc --noEmit",
+    "test:browser": "bun test tests"
   },
   "dependencies": {
     "@fontsource-variable/geist": "^6.0.1",
+    "@fontsource/amiri": "^6.0.0",
     "@fontsource/amiri-quran": "^6.0.0",
     "@fontsource/aref-ruqaa": "^6.0.0",
+    "@fontsource/noto-naskh-arabic": "^6.0.0",
     "@fontsource/noto-sans-arabic": "^6.0.0",
+    "@fontsource/scheherazade-new": "^6.0.0",
     "fumadocs-core": "17.0.4",
     "fumadocs-mdx": "16.1.6",
     "fumadocs-ui": "17.0.4",
@@ -21,6 +25,7 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
+    "@types/bun": "^1.5.0",
     "@types/mdx": "^2.0.14",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",

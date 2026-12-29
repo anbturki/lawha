@@ -29,9 +29,16 @@ export default async function Page() {
         <div className={styles.intro}>
           <h1>Make Quran shorts on your own computer</h1>
           <p>Pick the verses, a reciter and a background. Lawha saves a video, a photo or plain text, ready to post.</p>
-          <Command text="npx @aliturki/lawha" place="hero" />
+          <div className={styles.start}>
+            {/* A full page load, so that the rules in worker.js for this page apply to it. */}
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+            <a href="/app" className={styles.open}>
+              Open Lawha
+            </a>
+            <Command text="npx @aliturki/lawha" place="hero" />
+          </div>
           <p className={styles.small}>
-            Needs <a href="https://nodejs.org">Node.js</a> 22 or newer. Free and open source. <Link href="/docs/get-started">Get started</Link>
+            Photos and text work here, in your browser. Videos need the installed version and <a href="https://nodejs.org">Node.js</a> 22 or newer. <Link href="/docs/get-started">Get started</Link>
           </p>
           <p className={styles.meaning}>
             <span lang="ar" dir="rtl">

@@ -10,7 +10,7 @@ bun run test:e2e
 
 The tests need Google Chrome and ffmpeg.
 
-If you change the website in `site/`, run `bun run typecheck` and `bun run build` there too.
+If you change the website in `site/`, run `bun run typecheck`, `bun run build` and `bun run test:browser` there too.
 
 Two rules have no exceptions:
 
