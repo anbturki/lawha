@@ -1,0 +1,102 @@
+@theme {
+  --font-sans: var(--font-alegreya-sans), var(--font-reem-kufi), sans-serif;
+  --font-mono: var(--font-red-hat-mono), Menlo, monospace;
+
+  --color-fd-background: #eef1eb;
+  --color-fd-foreground: #17191a;
+  --color-fd-muted: #e2e7da;
+  --color-fd-muted-foreground: #4b5348;
+  --color-fd-popover: #ffffff;
+  --color-fd-popover-foreground: #17191a;
+  --color-fd-card: #e2e7da;
+  --color-fd-card-foreground: #17191a;
+  --color-fd-border: #c6cebb;
+  --color-fd-primary: #24504c;
+  --color-fd-primary-foreground: #f9faf7;
+  --color-fd-secondary: #dfe5d6;
+  --color-fd-secondary-foreground: #17191a;
+  --color-fd-accent: #d3dbc7;
+  --color-fd-accent-foreground: #17191a;
+  --color-fd-ring: #24504c;
+}
+
+.dark {
+  --color-fd-background: #14120f;
+  --color-fd-foreground: #f1ece0;
+  --color-fd-muted: #1f1c17;
+  --color-fd-muted-foreground: #b3a994;
+  --color-fd-popover: #26221b;
+  --color-fd-popover-foreground: #f1ece0;
+  --color-fd-card: #1f1c17;
+  --color-fd-card-foreground: #f1ece0;
+  --color-fd-border: #3a342a;
+  --color-fd-primary: #e9b323;
+  --color-fd-primary-foreground: #14120f;
+  --color-fd-secondary: #2d2820;
+  --color-fd-secondary-foreground: #f1ece0;
+  --color-fd-accent: #3a342a;
+  --color-fd-accent-foreground: #f1ece0;
+  --color-fd-ring: #e9b323;
+}
+
+#nd-sidebar,
+#nd-sidebar-mobile {
+  border: 0;
+  background: var(--band);
+}
+
+#nd-page h1 {
+  font-family: var(--font-reem-kufi), sans-serif;
+  font-weight: 500;
+}
+
+#nd-page .prose {
+  font-size: 1.125rem;
+  line-height: 1.6;
+
+  & :is(h2, h3) {
+    font-family: var(--font-reem-kufi), sans-serif;
+    font-weight: 500;
+    text-wrap: balance;
+  }
+
+  & :is(p, ul, ol) {
+    max-width: 42em;
+  }
+
+  & :not(pre) > code {
+    border: 0;
+    border-radius: 4px;
+    padding: 0.1em 0.35em;
+    background: var(--color-fd-secondary);
+    font-size: 0.85em;
+  }
+
+  & img {
+    border-radius: 0.5rem;
+  }
+}
+
+#nd-page .prose table {
+  border: 0;
+  background: none;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+
+  & :is(th, td) {
+    border: 0;
+    border-bottom: 1px solid var(--color-fd-border);
+    padding: 0.65rem 1rem 0.65rem 0;
+    background: none;
+    vertical-align: top;
+  }
+
+  & th {
+    font-weight: 700;
+  }
+}
+
+#nd-page figure.shiki {
+  border: 0;
+  background: var(--color-fd-card);
+}

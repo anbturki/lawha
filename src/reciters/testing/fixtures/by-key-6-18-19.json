@@ -1,0 +1,55 @@
+{
+  "verse": {
+    "audio": {
+      "url": "//audio.example.test/second/018019.mp3",
+      "segments": [
+        [
+          "0",
+          "1",
+          "200",
+          "1290"
+        ],
+        [
+          "1",
+          "2",
+          "1300",
+          "2390"
+        ],
+        [
+          "2",
+          "3",
+          "2400",
+          "3490"
+        ],
+        [
+          "3",
+          "4",
+          "3500",
+          "4590"
+        ]
+      ]
+    },
+    "words": [
+      {
+        "char_type_name": "word",
+        "text_uthmani": "one"
+      },
+      {
+        "char_type_name": "word",
+        "text_uthmani": "two"
+      },
+      {
+        "char_type_name": "word",
+        "text_uthmani": "three"
+      },
+      {
+        "char_type_name": "word",
+        "text_uthmani": "four"
+      },
+      {
+        "char_type_name": "end",
+        "text_uthmani": "1"
+      }
+    ]
+  }
+}

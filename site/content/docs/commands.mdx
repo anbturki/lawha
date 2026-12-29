@@ -1,0 +1,22 @@
+---
+title: Commands
+description: Everything the lawha command can do.
+---
+
+| Command | What it does |
+| --- | --- |
+| `npx lawha` | Opens Lawha. The first time, it runs setup |
+| `npx lawha setup` | Changes keys, name, logo and other settings |
+| `npx lawha check` | Tests the Quran text, the browser, ffmpeg and your keys |
+| `npx lawha uninstall` | Removes settings, keys and the downloaded browser. Keeps your photos |
+
+| Option | For | What it does |
+| --- | --- | --- |
+| `--port 3590` | start | Uses another port this time |
+| `--set name=value` | setup | Changes one setting without questions. Can be repeated |
+| `--save-keys` | setup | Saves `QF_CLIENT_ID` and `QF_CLIENT_SECRET` from the environment, after a test |
+| `--install-browser` | setup | Downloads a browser, about 100 MB |
+| `--yes` | setup, uninstall | Asks nothing |
+| `--all` | uninstall | Removes your photos too |
+
+A command that fails ends with exit code 1. Stopping setup with Ctrl+C ends with 130 and changes nothing.

@@ -1,0 +1,27 @@
+Lawha
+Copyright 2026 Ali Turki
+
+Quran text and metadata, in data/tanzil
+
+  Tanzil Quran Text (Uthmani, version 1.1)
+  Copyright (C) 2007-2026 Tanzil Project
+  Creative Commons Attribution 3.0
+  https://tanzil.net
+
+  The files are exact copies, with their own notices and terms of use inside.
+  Changing the text is not allowed. Lawha refuses to run if one byte is different.
+
+Fonts, all under the SIL Open Font License 1.1
+
+  Amiri, Amiri Quran, Aref Ruqaa, Scheherazade New, Noto Naskh Arabic, Noto Sans Arabic, Geist
+
+  They come unchanged from the @fontsource packages. Each copyright line and licence
+  is in THIRD_PARTY.txt of the published package.
+
+Backgrounds and the icon are drawn by the code in this repository.
+
+Recitations and word timings are not included. Lawha asks Quran Foundation (https://quran.foundation)
+for them with the person's own keys, and deletes the recordings after each video.
+
+The published package holds built pages with code from other open source projects.
+Their names and licences are in THIRD_PARTY.txt.

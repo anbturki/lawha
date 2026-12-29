@@ -1,0 +1,34 @@
+@import "tailwindcss";
+@import "fumadocs-ui/css/neutral.css";
+@import "fumadocs-ui/css/preset.css";
+@import "@fontsource-variable/geist/index.css";
+@import "@fontsource/amiri-quran/arabic-400.css";
+@import "@fontsource/aref-ruqaa/arabic-700.css";
+@import "@fontsource/noto-sans-arabic/arabic-400.css";
+@import "./palette.css";
+@import "./docs-theme.css";
+
+html {
+  height: 100%;
+  scrollbar-gutter: stable;
+  font-variant-numeric: lining-nums;
+}
+
+/* The page keeps room for the scrollbar, so a dialog must not add it again. */
+html > body[data-scroll-locked] {
+  margin-right: 0 !important;
+  --removed-body-scroll-bar-size: 0 !important;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-reem-kufi), sans-serif;
+  font-size: 1.375rem;
+}
+
+:is(a, button, summary, [tabindex="0"]):focus-visible {
+  outline: 3px solid var(--color-fd-ring);
+  outline-offset: 2px;
+}

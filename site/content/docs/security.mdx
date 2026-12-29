@@ -1,0 +1,38 @@
+---
+title: Security and privacy
+description: What Lawha stores, what it sends, and what this website counts.
+---
+
+## The app
+
+The app, the command and the installer send no usage data to anyone.
+
+- It listens on `127.0.0.1` only, and refuses requests made for any other host name or from any other website.
+- Your photos and exports stay on your computer.
+- It contacts Quran Foundation and its audio server only when you use a reciter, with your own keys.
+- Setup downloads a browser only if you say yes.
+
+There is no sign-in, because no other computer can reach it. Do not put it behind a proxy or a tunnel.
+
+## Your keys
+
+They are saved in `~/.lawha/settings.json`, which only your user can read, and sent to Quran Foundation only. Setup hides the secret while you type and never prints it.
+
+A recording is kept only while its video is made, then deleted.
+
+## This website
+
+lawha.aliturki.com is separate from the app. It uses PostHog, with cookies, to count visits and see how the pages are used:
+
+- Pages opened and left, scrolling, clicks and links to other sites.
+- Which site or campaign you came from.
+- Loading speed, and errors in the page.
+- Copied commands, changed themes and opened pictures.
+- That the search was used and how many results it found. Not the words.
+- Recordings of how a page was used. Text typed into fields is hidden in them.
+
+A copy of this website on another address sends nothing.
+
+## Report a problem
+
+Please do not open a public issue for a security problem. Use "Report a vulnerability" on the [Security tab](https://github.com/anbturki/lawha/security) of the repository.

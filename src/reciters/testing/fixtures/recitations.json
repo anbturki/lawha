@@ -1,0 +1,64 @@
+{
+  "recitations": [
+    {
+      "id": 1,
+      "reciter_name": "Reciter 1",
+      "style": null
+    },
+    {
+      "id": 2,
+      "reciter_name": "Reciter 2",
+      "style": "Murattal"
+    },
+    {
+      "id": 3,
+      "reciter_name": "Reciter 3",
+      "style": null
+    },
+    {
+      "id": 4,
+      "reciter_name": "Reciter 4",
+      "style": null
+    },
+    {
+      "id": 5,
+      "reciter_name": "Reciter 5",
+      "style": null
+    },
+    {
+      "id": 6,
+      "reciter_name": "Reciter 6",
+      "style": null
+    },
+    {
+      "id": 7,
+      "reciter_name": "Reciter 7",
+      "style": null
+    },
+    {
+      "id": 8,
+      "reciter_name": "Reciter 8",
+      "style": null
+    },
+    {
+      "id": 9,
+      "reciter_name": "Reciter 9",
+      "style": null
+    },
+    {
+      "id": 10,
+      "reciter_name": "Reciter 10",
+      "style": null
+    },
+    {
+      "id": 11,
+      "reciter_name": "Reciter 11",
+      "style": null
+    },
+    {
+      "id": 12,
+      "reciter_name": "Reciter 12",
+      "style": null
+    }
+  ]
+}

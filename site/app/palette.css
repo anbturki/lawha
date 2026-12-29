@@ -1,0 +1,15 @@
+/* The colours of a written panel: sized paper, soot, yellow orpiment, red madder and green verdigris. */
+:root {
+  --soot: #14120f;
+  --orpiment: #e9b323;
+  --marker: #8c2f39;
+  --wall: #1b3d3b;
+  --band: #e2e7da;
+}
+
+.dark {
+  --soot: #0b0a08;
+  --marker: #e9b323;
+  --wall: #122b2a;
+  --band: #1f1c17;
+}

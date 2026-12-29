@@ -1,0 +1,28 @@
+---
+title: The Quran text
+description: Where the words come from and how Lawha keeps them exact.
+---
+
+The text is the Uthmani text of the [Tanzil Project](https://tanzil.net), version 1.1. Tanzil allows exact copies and does not allow changes.
+
+- The two Tanzil files are in the package as they were published, with their notices.
+- Lawha compares both with a fixed SHA-256 checksum when it starts. One different byte and it does not run.
+- Verses are never shortened, corrected or split in the middle of a word.
+- Pause marks stay with the word before them, and the verse number stays with the last word.
+- If a font does not load, the export stops. A missing mark is worse than a missing picture.
+
+## Lines and the recitation
+
+With **One at a time**, the lines of a verse appear as the reciter reaches them. The times come from Quran Foundation, which counts words in its own way. Lawha compares the two:
+
+| Case | What the video shows |
+| --- | --- |
+| The words match | Line after line, with the recitation |
+| The count differs, as in 2:181, 8:6, 13:37 and 37:130 | The whole verse at once |
+| The recording has no word times | The whole verse at once |
+
+Before a release, all 6,236 verses are laid out in every font and shape, and compared with the source letter by letter.
+
+## Found a mistake?
+
+Please [open an issue](https://github.com/anbturki/lawha/issues) with the verse, font and shape.

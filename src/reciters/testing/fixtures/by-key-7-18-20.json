@@ -1,0 +1,45 @@
+{
+  "verse": {
+    "audio": {
+      "url": "first/018020.mp3",
+      "segments": [
+        [
+          0,
+          1,
+          50,
+          940
+        ],
+        [
+          1,
+          2,
+          950,
+          1840
+        ],
+        [
+          2,
+          3,
+          1850,
+          2740
+        ]
+      ]
+    },
+    "words": [
+      {
+        "char_type_name": "word",
+        "text_uthmani": "five"
+      },
+      {
+        "char_type_name": "word",
+        "text_uthmani": "six"
+      },
+      {
+        "char_type_name": "word",
+        "text_uthmani": "seven"
+      },
+      {
+        "char_type_name": "end",
+        "text_uthmani": "1"
+      }
+    ]
+  }
+}

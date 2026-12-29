@@ -1,0 +1,46 @@
+---
+title: Get started
+description: Install Lawha, answer a few questions and save your first photo.
+---
+
+## 1. Run it
+
+You need [Node.js](https://nodejs.org) 22 or newer.
+
+```bash
+npx lawha
+```
+
+The first time, it asks a few questions. You can skip every one of them:
+
+| Question | If you skip it |
+| --- | --- |
+| Download a browser? Only asked if it finds no Chrome or Edge | Photos and videos stay off |
+| Add recitations and video? | Photos and text still work |
+| Your name or page, and a logo | Exports show neither |
+| Shape, font, port, limits and folders | The [defaults](/docs/configuration) are used |
+
+## 2. Make a photo
+
+1. Open `http://127.0.0.1:3580`.
+2. Pick a surah, then click a verse.
+3. Choose **Photo**, a shape and a background.
+4. Click **Export PNG**.
+
+## 3. Add video
+
+Stop Lawha with Ctrl+C, [get your keys](/docs/keys), and run setup again:
+
+```bash
+npx lawha setup
+```
+
+Setup tests the keys with a real request before it saves them. It also looks for ffmpeg, and offers to install it if Homebrew or winget is there.
+
+## Install it for good
+
+`npx` is enough. To have a `lawha` command:
+
+```bash
+npm install -g lawha
+```
