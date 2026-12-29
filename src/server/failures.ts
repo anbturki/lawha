@@ -29,7 +29,7 @@ const EXPLAINED: Failure[] = [
 const HTTP_NOT_FOUND = 404;
 
 function sourceMessage(error: QfError): string {
-  if (error.isWrongKey) return "Quran Foundation did not accept your keys. Run `npx lawha setup` to enter them again.";
+  if (error.isWrongKey) return "Quran Foundation did not accept your keys. Run `npx @aliturki/lawha setup` to enter them again.";
   if (error.status === HTTP_NOT_FOUND) return "Quran Foundation has no audio for these verses. Prelive keys only cover surahs 1 and 2.";
   return "Quran Foundation did not answer. Check your connection and try again.";
 }

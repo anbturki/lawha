@@ -12,9 +12,9 @@ Make Quran shorts on your own computer. Pick the verses, a reciter and a backgro
 You need [Node.js](https://nodejs.org) 22 or newer, and Google Chrome or Edge. Without a browser, setup can download one.
 
 ```bash
-npx lawha          # asks a few questions the first time, then opens
-npx lawha setup    # change your keys, name, logo and other settings
-npx lawha check    # see whether everything it needs is there
+npx @aliturki/lawha          # asks a few questions the first time, then opens
+npx @aliturki/lawha setup    # change your keys, name, logo and other settings
+npx @aliturki/lawha check    # see whether everything it needs is there
 ```
 
 | To make | You also need |

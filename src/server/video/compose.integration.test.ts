@@ -3,8 +3,7 @@ import { execFileSync } from "node:child_process";
 import { mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { writeFileSync } from "node:fs";
-import { buildComposeArgs, buildComposeGraph, type ComposeInput } from "./compose-args";
+import { buildComposeArgs, type ComposeInput } from "./compose-args";
 import { buildDecodeArgs, isFfmpegAvailable, probeAudioSeconds, runFfmpeg } from "./ffmpeg";
 
 const available = await isFfmpegAvailable();
@@ -71,10 +70,8 @@ describe.skipIf(!available)("compose with real ffmpeg", () => {
       gapSeconds: GAP_SECONDS,
       fadeOutSeconds: 0.5,
       lineFadeSeconds: 0.3,
-      graphFile: join(dir, "graph.txt"),
       outFile: join(dir, "out.mp4"),
     };
-    writeFileSync(input.graphFile, buildComposeGraph(input));
     outFile = input.outFile;
     await runFfmpeg(buildComposeArgs(input));
   });

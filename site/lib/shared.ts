@@ -13,7 +13,7 @@ export const gitConfig = {
   branch: "main",
 };
 export const repositoryUrl = `https://github.com/${gitConfig.user}/${gitConfig.repo}`;
-export const npmUrl = "https://www.npmjs.com/package/lawha";
+export const npmUrl = "https://www.npmjs.com/package/@aliturki/lawha";
 
 const getImageUrl = createGetUrl(docsImageRoute);
 

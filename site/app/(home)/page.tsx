@@ -29,7 +29,7 @@ export default async function Page() {
         <div className={styles.intro}>
           <h1>Make Quran shorts on your own computer</h1>
           <p>Pick the verses, a reciter and a background. Lawha saves a video, a photo or plain text, ready to post.</p>
-          <Command text="npx lawha" place="hero" />
+          <Command text="npx @aliturki/lawha" place="hero" />
           <p className={styles.small}>
             Needs <a href="https://nodejs.org">Node.js</a> 22 or newer. Free and open source. <Link href="/docs/get-started">Get started</Link>
           </p>

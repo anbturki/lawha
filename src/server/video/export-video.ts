@@ -13,7 +13,7 @@ import { captureCard } from "../export-photo";
 import type { RenderRequest } from "../render-request";
 import { getPaths, getSettings } from "../settings";
 import { fetchAudio } from "./audio-fetch";
-import { buildComposeArgs, buildComposeGraph } from "./compose-args";
+import { buildComposeArgs } from "./compose-args";
 import { buildDecodeArgs, probeAudioSeconds, runFfmpeg } from "./ffmpeg";
 import { stateRenderRequests } from "./state-requests";
 
@@ -23,7 +23,7 @@ const MS_PER_SECOND = 1000;
 
 export class VideoTooLongError extends Error {
   constructor(maxSeconds: number) {
-    super(`The video would be longer than ${maxSeconds} seconds. Pick fewer verses, or raise the limit with \`npx lawha setup\`.`);
+    super(`The video would be longer than ${maxSeconds} seconds. Pick fewer verses, or raise the limit with \`npx @aliturki/lawha setup\`.`);
     this.name = "VideoTooLongError";
   }
 }
@@ -99,10 +99,8 @@ export async function exportVideo(input: VideoInput): Promise<Uint8Array> {
       gapSeconds: VIDEO_GAP_MS / MS_PER_SECOND,
       fadeOutSeconds: fadeDurationMs(lastDurationMs) / MS_PER_SECOND,
       lineFadeSeconds: LINE_FADE_MS / MS_PER_SECOND,
-      graphFile: join(dir, "graph.txt"),
       outFile: join(dir, "out.mp4"),
     };
-    await writeFile(compose.graphFile, buildComposeGraph(compose));
     await runFfmpeg(buildComposeArgs(compose), input.signal);
     return new Uint8Array(await readFile(compose.outFile));
   } finally {

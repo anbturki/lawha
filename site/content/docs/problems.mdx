@@ -3,18 +3,18 @@ title: Problems
 description: What the messages mean and what to do.
 ---
 
-Start with `npx lawha check`. It tests every part and names the one that fails.
+Start with `npx @aliturki/lawha check`. It tests every part and names the one that fails.
 
 | Message | What to do |
 | --- | --- |
-| No browser was found | Install Google Chrome, or run `npx lawha setup` to download a browser |
+| No browser was found | Install Google Chrome, or run `npx @aliturki/lawha setup` to download a browser |
 | Video needs ffmpeg | macOS: `brew install ffmpeg`. Debian and Ubuntu: `sudo apt install ffmpeg`. Windows: `winget install --id Gyan.FFmpeg -e` |
 | Quran Foundation did not accept your keys | Copy both again from the [Developer Console](https://dev-console.quran.foundation/projects), and run setup |
 | Quran Foundation has no audio for these verses | You have prelive keys, which only cover surahs 1 and 2 |
 | The verses are too long for this shape | Pick fewer verses, or 9:16 |
-| Port 3580 is in use | Lawha may already be open. Otherwise run `npx lawha --port 3590` |
+| Port 3580 is in use | Lawha may already be open. Otherwise run `npx @aliturki/lawha --port 3590` |
 | The Quran file was changed or damaged | Install Lawha again. It does not run with changed text |
 
 On Linux, the downloaded browser may need system libraries. Installing Google Chrome or Chromium from your package manager is the easier way.
 
-Something else? [Open an issue](https://github.com/anbturki/lawha/issues) with the output of `npx lawha check`. It never shows your keys.
+Something else? [Open an issue](https://github.com/anbturki/lawha/issues) with the output of `npx @aliturki/lawha check`. It never shows your keys.

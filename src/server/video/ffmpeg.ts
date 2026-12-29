@@ -20,7 +20,7 @@ export class FfmpegError extends Error {
 
 export class FfmpegMissingError extends Error {
   constructor() {
-    super("Video needs ffmpeg, which was not found. Run `npx lawha setup` to see how to install it.");
+    super("Video needs ffmpeg, which was not found. Run `npx @aliturki/lawha setup` to see how to install it.");
     this.name = "FfmpegMissingError";
   }
 }

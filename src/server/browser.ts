@@ -6,7 +6,7 @@ type FixedBrowser = (typeof FIXED_BROWSERS)[number];
 
 export class BrowserMissingError extends Error {
   constructor() {
-    super("No browser was found to draw the picture. Install Google Chrome, or run `npx lawha setup` to download one.");
+    super("No browser was found to draw the picture. Install Google Chrome, or run `npx @aliturki/lawha setup` to download one.");
     this.name = "BrowserMissingError";
   }
 }

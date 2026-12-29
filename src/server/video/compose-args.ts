@@ -8,7 +8,6 @@ export type ComposeInput = {
   gapSeconds: number;
   fadeOutSeconds: number;
   lineFadeSeconds: number;
-  graphFile: string;
   outFile: string;
 };
 
@@ -84,7 +83,7 @@ export function buildComposeArgs(input: ComposeInput): string[] {
     ...GLOBAL_ARGS,
     ...stateInputs,
     ...audioInputs,
-    "-/filter_complex", input.graphFile,
+    "-filter_complex", buildComposeGraph(input),
     "-map", "[vout]", "-map", "[aout]",
     "-c:v", "libx264", "-preset", "medium", "-tune", "stillimage", "-crf", CRF, "-profile:v", "high", "-pix_fmt", "yuv420p",
     "-g", GOP_FRAMES, "-bf", "2", "-r", String(FRAMES_PER_SECOND),

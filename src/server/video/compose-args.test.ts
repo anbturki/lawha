@@ -9,7 +9,6 @@ const BASE: ComposeInput = {
   gapSeconds: 0.4,
   fadeOutSeconds: 1.5,
   lineFadeSeconds: 0.5,
-  graphFile: "/t/graph.txt",
   outFile: "/t/out.mp4",
 };
 
@@ -66,9 +65,8 @@ describe("buildComposeArgs", () => {
     expect(args[args.indexOf("-protocol_whitelist") + 1]).toBe("file");
   });
 
-  test("reads the graph from a file and maps the two outputs", () => {
-    expect(args).toContain("-/filter_complex");
-    expect(args[args.indexOf("-/filter_complex") + 1]).toBe("/t/graph.txt");
+  test("passes the graph and maps the two outputs", () => {
+    expect(args[args.indexOf("-filter_complex") + 1]).toBe(buildComposeGraph(BASE));
     expect(args.join(" ")).toContain("-map [vout] -map [aout]");
   });
 

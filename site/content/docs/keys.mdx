@@ -9,7 +9,7 @@ The recitations and their word timings come from Quran Foundation. Each person u
 2. Make a project, then an app of type **Backend**.
 3. If it asks for permissions, allow reading Quran content and audio: `content.quran.read` and `content.audio.read`.
 4. Copy the client ID and the client secret.
-5. Run `npx lawha setup` and paste them.
+5. Run `npx @aliturki/lawha setup` and paste them.
 
 Quran Foundation may ask for more details about your app before it gives production keys. Its [developer terms](https://api-docs.quran.foundation/legal/developer-terms) apply to you.
 
@@ -22,7 +22,7 @@ Prelive keys are for testing and only cover surahs 1 and 2. Setup finds out whic
 For scripts, put the keys in the environment. They are tested, then saved:
 
 ```bash
-QF_CLIENT_ID=your-id QF_CLIENT_SECRET=your-secret npx lawha setup --save-keys
+QF_CLIENT_ID=your-id QF_CLIENT_SECRET=your-secret npx @aliturki/lawha setup --save-keys
 ```
 
 Lawha also reads both variables each time it starts, so you can leave them out of the settings file.

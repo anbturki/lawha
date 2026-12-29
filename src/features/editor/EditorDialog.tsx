@@ -74,7 +74,7 @@ function AudioKeysHelp() {
         <p className="text-base font-medium text-foreground">Add your keys to make videos</p>
         <p>The recitations come from Quran Foundation, which gives each person their own free keys. Photos and text work without them.</p>
         <p>
-          Stop Lawha, run <code className="rounded bg-card px-1.5 py-0.5 text-foreground">npx lawha setup</code>, and start it again.
+          Stop Lawha, run <code className="rounded bg-card px-1.5 py-0.5 text-foreground">npx @aliturki/lawha setup</code>, and start it again.
         </p>
       </div>
     </Message>

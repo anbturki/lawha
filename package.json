@@ -1,5 +1,5 @@
 {
-  "name": "lawha",
+  "name": "@aliturki/lawha",
   "version": "0.1.0-alpha.1",
   "scripts": {
     "dev": "next dev --webpack -p 3580 -H 127.0.0.1",

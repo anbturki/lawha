@@ -9,7 +9,7 @@ import { UserError } from "./errors";
 
 const PRIVATE_FILE = 0o600;
 const PRIVATE_FOLDER = 0o700;
-const MARKER_TEXT = "Lawha made this folder. `npx lawha uninstall` removes it.\n";
+const MARKER_TEXT = "Lawha made this folder. `npx @aliturki/lawha uninstall` removes it.\n";
 
 export function paths() {
   return homePaths(homeFolder());

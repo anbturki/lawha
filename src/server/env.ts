@@ -31,7 +31,7 @@ export function qfEnv(settings: KeySettings): QfEnv {
 
 export class AudioKeysMissingError extends Error {
   constructor() {
-    super("Video and reciters need your own free Quran Foundation keys. Run `npx lawha setup` to add them.");
+    super("Video and reciters need your own free Quran Foundation keys. Run `npx @aliturki/lawha setup` to add them.");
     this.name = "AudioKeysMissingError";
   }
 }

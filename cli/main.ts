@@ -12,10 +12,10 @@ type Command = (typeof COMMANDS)[number];
 
 const HELP = `Lawha ${packageVersion}: make Quran shorts on your own computer
 
-  npx lawha              Open it. The first time, it asks a few questions
-  npx lawha setup        Change your keys, name, logo and other settings
-  npx lawha check        See whether everything it needs is there
-  npx lawha uninstall    Remove its settings and files from this computer
+  npx @aliturki/lawha              Open it. The first time, it asks a few questions
+  npx @aliturki/lawha setup        Change your keys, name, logo and other settings
+  npx @aliturki/lawha check        See whether everything it needs is there
+  npx @aliturki/lawha uninstall    Remove its settings and files from this computer
 
 Options
   --port <number>        start: use this port this time
@@ -77,7 +77,7 @@ async function runCommand(command: Command, flags: Flags): Promise<void> {
       return start(flags);
     case "setup":
       if (await setup(flags)) return openLawha();
-      return outro("Open it with: npx lawha");
+      return outro("Open it with: npx @aliturki/lawha");
     case "check": {
       const { runCheck } = await import("./check");
       if (!(await runCheck())) process.exitCode = 1;
@@ -101,7 +101,7 @@ async function dispatch(args: string[]): Promise<void> {
     return;
   }
   const [word = "start", ...extra] = positionals;
-  if (!isCommand(word) || extra.length > 0) throw new UserError(`"${positionals.join(" ")}" is not a command. See: npx lawha --help`);
+  if (!isCommand(word) || extra.length > 0) throw new UserError(`"${positionals.join(" ")}" is not a command. See: npx @aliturki/lawha --help`);
   // Playwright reads this once, when it is first loaded.
   process.env.PLAYWRIGHT_BROWSERS_PATH = paths().browsers;
   await runCommand(word, flags);

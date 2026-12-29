@@ -90,8 +90,9 @@
   color: var(--orpiment);
 
   & code {
-    padding: 0.8rem 1.25rem;
-    font-size: 1.125rem;
+    padding: 0.8rem clamp(0.75rem, 4vw, 1.25rem);
+    font-size: clamp(0.75rem, 4vw, 1.125rem);
+    white-space: nowrap;
   }
 
   & button {

@@ -25,7 +25,7 @@ function listen(server: Server, port: number): Promise<void> {
   return new Promise((resolve, reject) => {
     server.once("error", (error: NodeJS.ErrnoException) => {
       const isTaken = error.code === "EADDRINUSE";
-      reject(isTaken ? new UserError(`Port ${port} is in use. Lawha may already be open there. For another port: npx lawha --port ${port + 1}`) : error);
+      reject(isTaken ? new UserError(`Port ${port} is in use. Lawha may already be open there. For another port: npx @aliturki/lawha --port ${port + 1}`) : error);
     });
     server.listen(port, HOST, resolve);
   });
@@ -60,7 +60,7 @@ export async function start(): Promise<void> {
     await emptyWorkFolder();
     await ready;
     log.success(`Lawha is ready: ${origin}`);
-    if (!hasAudioKeys(settings)) log.info("Video is off until you add keys with: npx lawha setup");
+    if (!hasAudioKeys(settings)) log.info("Video is off until you add keys with: npx @aliturki/lawha setup");
     log.info("Only this computer can open it. Press Ctrl+C to stop.");
     await stopped;
   } finally {
