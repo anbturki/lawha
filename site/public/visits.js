@@ -19,6 +19,8 @@ if (location.hostname === "lawha.aliturki.com") {
       disable_surveys: true,
       capture_performance: { web_vitals: true },
       capture_exceptions: true,
+      capture_dead_clicks: true,
+      capture_heatmaps: true,
       loaded: (posthog) => {
         posthog.register({ site: "lawha" });
         window.dispatchEvent(new Event("visits:ready"));
